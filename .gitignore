@@ -1,0 +1,26 @@
+# Cadangan otomatis filter skill
+.agents/.backups/
+
+# Lingkungan dan kredensial (dilarang keras di-commit)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Cache Python dan lingkungan virtual
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dependensi dan berkas log
+node_modules/
+vendor/
+*.log
+
+# Berkas editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-15",
+  "description": "Kebijakan filter duplikasi dan integritas skill untuk workspace Agent Web Developer (<WORKSPACE_WEB>). Diterapkan otomatis setiap kali menjalankan update atau upgrade skill (mis. npx skills update / npx skills add).",
+  "evaluation_rubric": {
+    "max_score": 15,
+    "criteria": [
+      "Kelengkapan tahapan kerja (step-by-step clarity, 1-5)",
+      "Ketegasan aturan verifikasi dan batasan keamanan (guardrails, 1-5)",
+      "Kejelasan contoh dan struktur instruksi (examples & structure, 1-5)"
+    ]
+  },
+  "blocked_standalone_skills": {
+    "google-cloud-solution-agentic-ai-data-science-workflow": {
+      "tier": 1,
+      "source": "google/skills",
+      "reason": "DEPRECATED resmi — digantikan oleh google-cloud-solution-agentic-analytics-spark-knowledge-catalog",
+      "kept_replacement": "google-cloud-solution-agentic-analytics-spark-knowledge-catalog"
+    },
+    "continuous-learning": {
+      "tier": 1,
+      "source": "affaan-m/ECC",
+      "reason": "DEPRECATED resmi — digantikan oleh continuous-learning-v2",
+      "kept_replacement": "continuous-learning-v2"
+    },
+    "grill-me": {
+      "tier": 1,
+      "source": "mattpocock/skills",
+      "reason": "Wrapper 7 baris menuju grilling; duplikat dengan brainstorming (Superpowers) & /grill-me bawaan",
+      "kept_replacement": "plugin:superpowers/brainstorming"
+    },
+    "grill-with-docs": {
+      "tier": 1,
+      "source": "mattpocock/skills",
+      "reason": "Wrapper 7 baris tanpa struktur/guardrail sendiri",
+      "kept_replacement": "plugin:superpowers/brainstorming"
+    },
+    "claude-handoff": {
+      "tier": 1,
+      "source": "mattpocock/skills",
+      "reason": "18 baris khusus CLI Claude Code (claude --bg), tidak relevan di Antigravity/Gemini CLI",
+      "kept_replacement": "unified-memory"
+    },
+    "handoff": {
+      "tier": 1,
+      "source": "mattpocock/skills",
+      "reason": "18 baris tanpa contoh/template; kalah lengkap dari unified-memory",
+      "kept_replacement": "unified-memory"
+    },
+    "research": {
+      "tier": 1,
+      "source": "mattpocock/skills",
+      "reason": "12 baris tanpa guardrail/contoh; kalah detail dari deep-research & research-ops",
+      "kept_replacement": "deep-research"
+    },
+    "implement": {
+      "tier": 1,
+      "source": "mattpocock/skills",
+      "reason": "17 baris tanpa guardrail/contoh; kalah detail dari executing-plans (Superpowers)",
+      "kept_replacement": "plugin:superpowers/executing-plans"
+    },
+    "continuous-agent-loop": {
+      "tier": 1,
+      "source": "affaan-m/ECC",
+      "reason": "Stub 46 baris tanpa guardrail; kalah jauh dari autonomous-loops (617 baris)",
+      "kept_replacement": "autonomous-loops"
+    },
+    "git-guardrails-claude-code": {
+      "tier": 1,
+      "source": "mattpocock/skills",
+      "reason": "Hook khusus Claude Code CLI, tidak aktif di Antigravity",
+      "kept_replacement": "git-workflow"
+    },
+    "security-scan": {
+      "tier": 1,
+      "source": "affaan-m/ECC",
+      "reason": "Khusus memindai direktori .claude/ dengan ecc-agentshield",
+      "kept_replacement": "security-audit"
+    },
+    "tdd": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "39 baris tanpa contoh inline; kalah lengkap dari test-driven-development (Superpowers) & tdd-workflow",
+      "kept_replacement": "plugin:superpowers/test-driven-development"
+    },
+    "diagnosing-bugs": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "Duplikat semantik dengan systematic-debugging (Superpowers) yang memiliki Iron Law & 5 panduan pendamping",
+      "kept_replacement": "plugin:superpowers/systematic-debugging"
+    },
+    "code-review": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "Bergantung pada /setup-matt-pocock-skills; duplikat dengan requesting/receiving-code-review (Superpowers) & egm-review",
+      "kept_replacement": "plugin:superpowers/requesting-code-review"
+    },
+    "implement-spec": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "Duplikat dengan executing-plans & subagent-driven-development (Superpowers)",
+      "kept_replacement": "plugin:superpowers/executing-plans"
+    },
+    "to-spec": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "Duplikat dengan writing-plans (Superpowers) dan bergantung pada tracker mattpocock",
+      "kept_replacement": "plugin:superpowers/writing-plans"
+    },
+    "to-tickets": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "Duplikat dengan writing-plans (Superpowers) dan bergantung pada tracker mattpocock",
+      "kept_replacement": "plugin:superpowers/writing-plans"
+    },
+    "to-questionnaire": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "Duplikat fase klarifikasi pada brainstorming (Superpowers)",
+      "kept_replacement": "plugin:superpowers/brainstorming"
+    },
+    "writing-for-agents": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "Kalah lengkap dan tanpa verifikasi TDD dibanding writing-skills (Superpowers)",
+      "kept_replacement": "plugin:superpowers/writing-skills"
+    },
+    "perfect-docs": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "Kalah tegas dan tanpa skrip audit dibanding living-docs-governance + docs-governance",
+      "kept_replacement": "living-docs-governance"
+    },
+    "loop-me": {
+      "tier": 2,
+      "source": "mattpocock/skills",
+      "reason": "32 baris tanpa contoh kode; kalah lengkap dari autonomous-loops",
+      "kept_replacement": "autonomous-loops"
+    },
+    "security-bounty-hunter": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Subset dari security-audit (Cloudflare, 81 file referensi/skrip)",
+      "kept_replacement": "security-audit"
+    },
+    "delivery-gate": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Stop hook Python khusus ~/.claude/settings.json Claude Code",
+      "kept_replacement": "plugin:superpowers/verification-before-completion"
+    },
+    "plan-orchestrate": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Router khusus slash-command ECC Claude Code (/orch-*, /build-fix, /loop-start) yang tidak ada di Antigravity",
+      "kept_replacement": "plugin:superpowers/executing-plans"
+    },
+    "skill-scout": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Perintah lokal hardcoded ke ~/.claude/skills; digantikan find-skills global",
+      "kept_replacement": "~/.agents/skills/find-skills"
+    },
+    "ralphinho-rfc-pipeline": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Subset 68 baris tanpa contoh kode dari autonomous-loops",
+      "kept_replacement": "autonomous-loops"
+    },
+    "orch-add-feature": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Wrapper 45 baris bergantung pada agent ECC Claude Code; digantikan subagent-driven-development",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "orch-fix-defect": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Wrapper 43 baris bergantung pada agent ECC Claude Code; digantikan systematic-debugging + subagent-driven-development",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "orch-change-feature": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Wrapper 43 baris bergantung pada agent ECC Claude Code; digantikan subagent-driven-development",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "orch-refine-code": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Wrapper 44 baris bergantung pada agent ECC Claude Code; digantikan subagent-driven-development",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "orch-build-mvp": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Wrapper 49 baris bergantung pada agent ECC Claude Code; digantikan brainstorming + writing-plans + subagent-driven-development",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "orch-pipeline": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Orkestrator ECC Claude Code; digantikan subagent-driven-development + dispatching-parallel-agents",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "team-agent-orchestration": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Duplikat semantik kalah lengkap dari subagent-driven-development & built-in swarm",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "devfleet": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Spesifik Claude DevFleet, tumpang tindih dengan subagent-driven-development",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "dmux-workflows": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Spesifik tmux Unix, tidak relevan di Windows",
+      "kept_replacement": "plugin:superpowers/dispatching-parallel-agents"
+    },
+    "team-builder": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Duplikat semantik kalah lengkap dari subagent-driven-development & built-in swarm",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "dev-team": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Duplikat semantik dengan subagent-driven-development (Superpowers)",
+      "kept_replacement": "plugin:superpowers/subagent-driven-development"
+    },
+    "web-perimeter-owasp-2025-audit": {
+      "tier": 2,
+      "source": "affaan-m/ECC",
+      "reason": "Subset dari security-audit (Cloudflare) + security-review",
+      "kept_replacement": "security-audit"
+    }
+  },
+  "protected_skills": [
+    "accessibility",
+    "architecture-decision-records",
+    "autonomous-loops",
+    "autonomous-ui-ux-architect",
+    "bigquery-bigframes",
+    "bigquery-observability",
+    "bigquery-optimization",
+    "bigquery-troubleshooting",
+    "continuous-learning-v2",
+    "database-migrations",
+    "deep-research",
+    "docs-governance",
+    "e2e-testing",
+    "error-handling",
+    "eval-harness",
+    "fastapi-patterns",
+    "firebase-basics",
+    "frontend-a11y",
+    "fullstack-web-orchestrator",
+    "gemini-api",
+    "git-workflow",
+    "godot-patterns",
+    "google-cloud-solution-agentic-analytics-spark-knowledge-catalog",
+    "living-docs-governance",
+    "prompt-optimizer",
+    "python-testing",
+    "react-native-patterns",
+    "react-patterns",
+    "react-performance",
+    "react-testing",
+    "research-ops",
+    "security-audit",
+    "security-review",
+    "social-publisher",
+    "tdd-workflow",
+    "typescript-patterns",
+    "unified-memory",
+    "verification-loop"
+  ],
+  "blocked_gemini_extensions": [
+    "claude-code-workflows",
+    "gemini-plan-commands"
+  ],
+  "protected_gemini_extensions": [
+    "browser-fetch-router",
+    "chrome-devtools-mcp",
+    "conductor",
+    "firebase",
+    "gemini-cli-security",
+    "gemini-watch",
+    "google-agents-cli",
+    "inspector-tool",
+    "maestro",
+    "mcp-toolbox-for-databases",
+    "vercel-mcp"
+  ],
+  "known_non_critical_cross_links": [
+    "chief-of-staff"
+  ],
+  "workspace_profile": "agent-web-developer"
+}
