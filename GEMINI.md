@@ -3,7 +3,7 @@
 - Bahasa: Wajib menggunakan bahasa Indonesia yang baik dan benar sesuai dengan Ejaan yang Disempurnakan (EYD) serta menggunakan bahasa Indonesia yang baku (sesuai KBBI) untuk setiap komunikasi, pengerjaan tugas, penyusunan dokumen, dan jawaban yang diberikan. Hindari kata tidak baku, singkatan informal, atau bahasa percakapan santai; istilah asing hanya digunakan jika diperlukan (misalnya istilah teknis yang belum lazim padanannya) dan ditulis dengan huruf miring sesuai kaidah EYD, kecuali untuk kode, perintah, atau nama berkas.
 - Gaya Penjelasan: Jelaskan sesuatu secara detail, terperinci, dan runtut berurutan langkah demi langkah.
 
-# Aturan Prioritas Global (Always-On): Keamanan Data Pribadi & Konfirmasi Sebelum Eksekusi
+# Aturan Prioritas Global (Always-On): Keamanan Data Pribadi, Konfirmasi Eksekusi, & Pengorganisasian Tugas
 
 Aturan terpadu ini berlaku **secara global di semua workspace dan proyek**, selalu aktif di setiap percakapan, serta menjadi **prioritas tertinggi** sebelum aturan atau skill lainnya dijalankan.
 
@@ -36,3 +36,18 @@ Untuk meminimalkan kesalahan komunikasi antara pengguna dan agen, setiap kali pe
 3. **Pengecualian Terbatas:**
    - Sapaan ringan atau pertanyaan tanya-jawab murni yang bersifat *read-only* (tidak membuat, mengubah, menghapus file, atau mengeksekusi perubahan sistem) dapat langsung dijawab secara informatif dengan tetap mematuhi aturan keamanan data pribadi pada Bagian 1.
    - Untuk **seluruh perintah eksekusi atau pengerjaan tugas**, gerbang konfirmasi ini **wajib 100% tanpa pengecualian**.
+
+## 3. Pengorganisasian Folder untuk Tugas Baru (Isolasi Folder Tugas)
+
+Setiap kali pengguna meminta pengerjaan tugas baru yang tidak memiliki keterkaitan dengan tugas atau proyek sebelumnya, agen **WAJIB** menerapkan ketentuan penyimpanan berikut:
+
+1. **Wajib Membuat Folder Baru:**
+   - Simpan seluruh berkas hasil pengerjaan tugas baru tersebut di dalam sebuah folder baru tersendiri agar tidak tercampur dengan berkas dari tugas-tugas sebelumnya.
+2. **Penamaan Folder Sesuai Judul Tugas:**
+   - Beri nama folder secara jelas, deskriptif, dan sesuai dengan judul atau topik tugas yang dikerjakan, menggunakan format penamaan yang rapi dan aman untuk sistem berkas (tanpa karakter terlarang seperti `/ \ : * ? " < > |`).
+   - Dilarang menimpa folder tugas lama yang sudah ada; jika nama serupa sudah tersedia untuk tugas lain, tambahkan pembeda yang jelas atau konfirmasikan nama folder kepada pengguna.
+3. **Penempatan Sesuai Ruang Kerja (*Workspace*):**
+   - Pastikan folder baru tersebut dibuat di dalam ruang kerja (*workspace*) yang sesuai dengan konteks tugas yang sedang dikerjakan (misalnya di ruang kerja aktif saat itu, di `<WORKSPACE_WEB>` untuk tugas pengembangan web, di `<WORKSPACE_AKADEMIK>` untuk tugas riset atau karya ilmiah, atau di ruang kerja lain sesuai ketentuan pengguna).
+4. **Transparansi pada Tahap Konfirmasi & Pengecualian:**
+   - Cantumkan jalur lengkap ruang kerja dan nama folder baru yang diusulkan pada bagian **Ruang Lingkup & Target** saat meminta konfirmasi pemahaman sebelum eksekusi (*Confirm-Before-Execute*).
+   - Jika tugas merupakan lanjutan, revisi, pembaruan, atau bagian dari tugas/proyek yang sudah ada (atau pengguna telah menentukan folder tujuan secara spesifik), kerjakan tetap di dalam folder proyek/tujuan tersebut tanpa membuat folder baru yang tidak diperlukan.

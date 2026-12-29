@@ -22,7 +22,7 @@ Repositori terpusat yang menghimpun seluruh ***skill* agen pengembang web yang t
 
 ```text
 .
-├── GEMINI.md                                  # Aturan prioritas global (EYD/KBBI, Privacy First, Confirm-Before-Execute)
+├── GEMINI.md                                  # Aturan prioritas global (EYD/KBBI, Privacy First, Confirm-Before-Execute, Isolasi Folder Tugas)
 ├── AGENTS.md                                  # Aturan utama ruang kerja Agent Web Developer
 ├── skills-lock.json                           # Berkas kunci sinkronisasi 568 skill ruang kerja
 ├── README.md                                  # Ringkasan repositori dan panduan cepat
@@ -57,6 +57,7 @@ Ekosistem ini menerapkan tata kelola berlapis dari aturan paling tinggi hingga a
    - Kewajiban penggunaan bahasa Indonesia yang baik, benar, dan baku sesuai EYD serta KBBI dengan penjelasan runtut langkah demi langkah.
    - **Keamanan & Privasi Data Pribadi (*Privacy First*):** Larangan kebocoran kredensial (*zero-leak*), redaksi otomatis data pribadi (`<REDACTED>`), minimisasi data, izin eksplisit sebelum pengiriman eksternal, dan *Privacy-by-Design*.
    - **Konfirmasi Sebelum Eksekusi (*Confirm-Before-Execute*):** Agen wajib menyampaikan ringkasan pemahaman (maksud, ruang lingkup, rencana langkah, dan dampak privasi) serta menunggu persetujuan eksplisit sebelum mengubah berkas atau menjalankan perintah mutasi.
+   - **Pengorganisasian Folder untuk Tugas Baru (Isolasi Folder Tugas):** Setiap tugas baru yang tidak terkait proyek sebelumnya wajib disimpan dalam folder baru tersendiri bernama deskriptif di ruang kerja yang sesuai.
 2. **`AGENTS.md` (Aturan Ruang Kerja Agent Web Developer):**
    - Menghubungkan 4 mekanisme otomatisasi utama: filter pascapembaruan *skill*, aktivasi `autonomous-ui-ux-architect`, aktivasi `fullstack-web-orchestrator`, dan integrasi Git/GitHub aman.
 3. **`.agents/rules/*.md` (Prosedur Operasional Rinci):**

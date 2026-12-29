@@ -10,7 +10,8 @@ Dokumen ini menjelaskan hubungan hierarkis antara `GEMINI.md`, `AGENTS.md`, empa
 Lapisan 1 (Tertinggi) : GEMINI.md
                         ├── Bahasa Indonesia baku (EYD & KBBI) + penjelasan runtut
                         ├── Privacy First (Zero-Leak, <REDACTED>, izin eksternal, UU PDP/GDPR)
-                        └── Confirm-Before-Execute (gerbang persetujuan wajib sebelum eksekusi)
+                        ├── Confirm-Before-Execute (gerbang persetujuan wajib sebelum eksekusi)
+                        └── Isolasi Folder Tugas (folder baru deskriptif untuk setiap tugas baru)
                               │
                               ▼
 Lapisan 2 (Ruang Kerja): AGENTS.md
